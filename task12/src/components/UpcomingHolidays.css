@@ -1,0 +1,127 @@
+/* src/components/UpcomingHolidays.css */
+.upcoming-holidays {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.holidays-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.holidays-header h2 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 1.5rem;
+}
+
+.holidays-count {
+  background: #f3f4f6;
+  color: #6b7280;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.holidays-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.holiday-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  border: 1px solid #f3f4f6;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.holiday-item:hover {
+  background: #f8fafc;
+  border-color: #e5e7eb;
+}
+
+.holiday-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.holiday-info {
+  flex: 1;
+}
+
+.holiday-info h4 {
+  margin: 0 0 6px 0;
+  color: #1f2937;
+  font-size: 0.95rem;
+}
+
+.holiday-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.8rem;
+}
+
+.holiday-date {
+  color: #6b7280;
+}
+
+.holiday-type {
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.holiday-countdown {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-radius: 6px;
+  min-width: 60px;
+}
+
+.countdown-days {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #3b82f6;
+  line-height: 1;
+}
+
+.countdown-label {
+  font-size: 0.7rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.holidays-footer {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.view-calendar-btn {
+  background: transparent;
+  color: #3b82f6;
+  border: 1px solid #3b82f6;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.view-calendar-btn:hover {
+  background: #3b82f6;
+  color: white;
+}
